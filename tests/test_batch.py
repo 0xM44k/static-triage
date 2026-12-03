@@ -24,3 +24,13 @@ def test_batch_scores_a_directory_and_records_an_import_hash(tmp_path):
 
     parsed = analyze_path(marked, load_config())
     assert parsed["pe"]["import_name_sha256"]
+
+
+def test_a_file_that_cannot_be_read_is_stored_by_name(tmp_path):
+    rejected = tmp_path / "too-big.bin"
+    rejected.write_bytes(b"x" * 32)
+    config = load_config()
+    config["max_file_bytes"] = 8
+    report = scan_directory(tmp_path, config, limit=10)
+    assert report["files"][0]["path"] == "too-big.bin"
+    assert "error" in report["files"][0]

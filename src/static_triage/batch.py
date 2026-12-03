@@ -23,7 +23,7 @@ def scan_directory(path: str | Path, config: dict[str, Any], *, limit: int = 200
         try:
             report = analyze_path(candidate, config)
         except DefenseLabError as exc:
-            rows.append({"path": str(candidate), "error": str(exc)})
+            rows.append({"path": candidate.name, "error": str(exc)})
             continue
         rows.append(
             {
