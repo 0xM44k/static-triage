@@ -1,0 +1,13 @@
+[project]
+name = "static-triage"
+version = "1.0.0"
+description = "Static file triage. Reads bytes and scores them. Does not execute samples."
+requires-python = ">=3.11"
+
+authors = [{ name = "Maak" }]
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

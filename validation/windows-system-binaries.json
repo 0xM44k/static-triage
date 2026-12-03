@@ -1,0 +1,82 @@
+{
+  "source": "C:/Windows/System32",
+  "summary": {
+    "low": 2,
+    "informational": 5
+  },
+  "files": [
+    {
+      "path": "notepad.exe",
+      "size": 360448,
+      "sha256": "2d0b3948c1edc5c6a1d1f3e3658613252cfbbfa1b98b46cb7cc8e5bf2efb158f",
+      "label": "low",
+      "points": 36,
+      "classes": [
+        "imports",
+        "strings"
+      ]
+    },
+    {
+      "path": "where.exe",
+      "size": 65536,
+      "sha256": "f51fab8041e5023d7290b540a2106f051ef0bd2bc3443c9daf318628b560fa29",
+      "label": "informational",
+      "points": 8,
+      "classes": [
+        "strings"
+      ]
+    },
+    {
+      "path": "findstr.exe",
+      "size": 65536,
+      "sha256": "867816f8a714a87f5f573ebbe3a526931fbe787cc03b4ec7ac8a970c9d8c0264",
+      "label": "informational",
+      "points": 8,
+      "classes": [
+        "strings"
+      ]
+    },
+    {
+      "path": "cmd.exe",
+      "size": 339968,
+      "sha256": "ccd79a7568ea9240ccd6fe124807b9d3e4dbc3a4cf92954299ac3029f4a91d02",
+      "label": "low",
+      "points": 36,
+      "classes": [
+        "imports",
+        "strings"
+      ]
+    },
+    {
+      "path": "attrib.exe",
+      "size": 45056,
+      "sha256": "064181108cd8d7f110cc11b84dbf2d7f18fd5f52a2ee989985d88a969f093dbe",
+      "label": "informational",
+      "points": 8,
+      "classes": [
+        "strings"
+      ]
+    },
+    {
+      "path": "hostname.exe",
+      "size": 40960,
+      "sha256": "7bf6bdd266f2fa3d3634c4f1fb21ece653642fd1b852ed1ced80d597cce3acdb",
+      "label": "informational",
+      "points": 8,
+      "classes": [
+        "strings"
+      ]
+    },
+    {
+      "path": "ping.exe",
+      "size": 45056,
+      "sha256": "e4224d18c3c96826e6f4240893fac02c8a1ff335ce92614fc8744369594dd468",
+      "label": "informational",
+      "points": 8,
+      "classes": [
+        "strings"
+      ]
+    }
+  ],
+  "rule": "suspicious starts at 40 points so one import name plus a string stays low"
+}
